@@ -123,3 +123,36 @@ GROOTFONTEIN
 172.27.11.0 0.0.0.63 area 0
 172.27.11.100 0.0.0.3 area 0
 172.27.11.72 0.0.0.3 area 0
+
+4.Passwords
+WINDHOEK
+console line: windAdmin
+secret: windh01
+telnet vty: adminWind
+
+OSHAKATI
+console line: oshaAdmin
+secret: oshak01
+telent vty: adminOsha
+
+MARIENTAL
+console line: mariAdmin
+secret: marie01
+telnet vty: adminMari
+
+OPUWO
+console line: opuwAdmin
+secret: opuwo01
+telnet vty: adminOpuw
+
+LUDERITZ
+console line: ludeAdmin
+secret: luder01
+telnet vty: adminLude
+
+GROOTFONTEIN
+console line: grooAdmin
+secret: groot01
+telnet vty: adminGroo
+
+
